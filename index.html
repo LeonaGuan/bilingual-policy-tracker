@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilingual Education Policy Tracker | All 50 US States</title>
+  <meta name="description" content="Explore bilingual education and English Language Learner (ELL) policy legislature across all 50 US states. Interactive map, timeline, and detailed policy analysis.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="nav-brand-icon">&#127963;&#65039;</span>
+        <span>Bilingual Education Policy Tracker</span>
+      </div>
+      <ul class="nav-links">
+        <li><button class="nav-link active" data-section="map">Map</button></li>
+        <li><button class="nav-link" data-section="policies">All Policies</button></li>
+        <li><button class="nav-link" data-section="timeline">Timeline</button></li>
+        <li><button class="nav-link" data-section="federal">Federal</button></li>
+        <li><button class="nav-link" data-section="data">Data</button></li>
+        <li><button class="nav-link" data-section="compare">Compare</button></li>
+        <li><button class="nav-link" data-section="scatter">Explore</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="app-container">
+
+    <!-- MAP SECTION -->
+    <div id="section-map" class="section active">
+      <div class="section-header">
+        <h1 class="section-title">US Bilingual Education Policy Map</h1>
+        <p class="section-subtitle">Click any state to explore its bilingual education and ELL legislation</p>
+      </div>
+
+      <div id="stats-bar"></div>
+
+      <div class="map-container">
+        <div id="map-area" class="map-svg-wrapper"></div>
+        <div class="map-legend">
+          <div class="legend-item">
+            <div class="legend-dot" style="background: #2563eb;"></div>
+            <span>Mandate</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background: #16a34a;"></div>
+            <span>Permissive</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background: #dc2626;"></div>
+            <span>Restrictive</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background: #7c3aed;"></div>
+            <span>Dual-Language</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background: #6b7280;"></div>
+            <span>No Specific Statute</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POLICIES SECTION -->
+    <div id="section-policies" class="section">
+      <div class="section-header">
+        <h1 class="section-title">All State Policies</h1>
+        <p class="section-subtitle">Browse and filter bilingual education legislation across all 50 states</p>
+      </div>
+      <div id="policies-filters"></div>
+      <div id="policies-list"></div>
+    </div>
+
+    <!-- TIMELINE SECTION -->
+    <div id="section-timeline" class="section">
+      <div id="timeline-content"></div>
+    </div>
+
+    <!-- FEDERAL SECTION -->
+    <div id="section-federal" class="section">
+      <div id="federal-content"></div>
+    </div>
+
+    <!-- DATA SECTION -->
+    <div id="section-data" class="section">
+      <div id="data-content"></div>
+    </div>
+
+    <!-- COMPARE SECTION -->
+    <div id="section-compare" class="section">
+      <div id="compare-content"></div>
+    </div>
+
+    <!-- SCATTER SECTION -->
+    <div id="section-scatter" class="section">
+      <div id="scatter-content"></div>
+    </div>
+
+  </main>
+
+  <!-- Map Tooltip -->
+  <div id="map-tooltip" class="map-tooltip">
+    <div class="map-tooltip-state"></div>
+    <div class="map-tooltip-type"></div>
+  </div>
+
+  <!-- App Script -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
